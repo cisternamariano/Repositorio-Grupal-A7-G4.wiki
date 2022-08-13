@@ -1,0 +1,6 @@
+1) SI,se cometio la infraccion de la ley 25326 "PROTECCION DE DATOS PERSONALES".
+2)La ley 25326: art 5; consentimiento, inciso 1 (El titular no da consetentimiento)art 9;inciso 1(El responsable del archivo de datos debe adoptar las medidas necesarias para garantizar la seguridad y confidencialidad de datos persales)inciso 2(prohibido resguardar datos en archivos que no reunan las condiciones nevesarias de integridad y seguridad.
+3)si, en la oficina ciberdelito de CBA. Solicitud de accion proteccion CAP VII, LEY 25326
+4)Los responsables a mi criterio en primer lugar al programador; porque como prosefional debe estar al tanto de la importancia sobre la Integridad de los datos personales, y en segundo lugar al dueño; Parque al ser un establecimiemto que maneja datos personales dla gente, debío acesoraese e inscribirse ante el Registro Nacional de Base de Datos, como lo establece la ley 25326 y como lo informa en la pagina oficial del gorbierno Argentino
+https://www.argentina.gob.ar/aaip/datospersonales.
+ALUMNO:DIEGO GARAY.
