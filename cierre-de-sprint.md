@@ -1,0 +1,3 @@
+Los que trabajamos (de un intento de armar un grupo decente) fueron: Diego, Saitama y mariano, habia otro integrante, pero fue desapareciendo, hasta ser los que estamos (3-4).
+Fuera de eso, hay ganas de hacer lo que podamos en la limitante de alumnos que somos y se hace bastante bien y rapido, nos comunicamos bien los que estamos.
+Me gustaria que nos combinaran con algun grupo bien armado, o algo mas adaptado a los que somos, porque hay entusiasmo y mas constancia, esperemos se nos permita seguir avanzando.
